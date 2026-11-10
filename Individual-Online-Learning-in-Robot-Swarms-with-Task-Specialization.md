@@ -1,4 +1,4 @@
-*Author: Paolo Baldini*<br>
+*Author: Paolo Baldini, Co-Author: Andrea Roli, Michele Braccini*<br>
 *Possible venues: Autonomous Robots, Robotics and Autonomous Systems, Swarm and Evolutionary Computation, IROS (upcoming)*
 
 This experiment builds on previous work concerning the individual, communication-free, online adaptation of robots in a swarm subject to a dynamic environment.
