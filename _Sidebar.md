@@ -4,4 +4,4 @@
   * [Evaluator](Evaluator)
   * [Policy](Policy)
   * [Gossip](Gossip)
-  * [Thymio](Thymio)
+  * [Thymio interface & model](Thymio-interface-and-model)
