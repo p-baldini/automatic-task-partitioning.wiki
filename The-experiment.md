@@ -1,3 +1,5 @@
+Tentative title: *Individual Online Learning in Robot Swarms with Task Specialization*
+
 *Author: Paolo Baldini, Co-Authors: Andrea Roli, Michele Braccini*<br>
 *Possible venues: Autonomous Robots, Robotics and Autonomous Systems, Swarm and Evolutionary Computation, IROS (upcoming)*
 
