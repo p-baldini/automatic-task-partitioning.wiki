@@ -6,3 +6,7 @@ We envision that the robot will need the following low-level behaviors to achiev
 - explorer: maps the area and identifies objects in it;
 - forager: pushes objects towards the nest;
 - spooler: navigates between the nest and the exchange area to, more efficiently, bring the preys to the nest.
+
+The orchestration of the behaviors requires several transition scenarios:
+- prey: enables the transition when a prey is identified;
+- ground: enables the transition when a specific ground color is identified.
