@@ -1,5 +1,3 @@
-# Individual Online Learning in Robot Swarms with Task Specialization
-
 *Author: Paolo Baldini*<br>
 *Possible venues: Autonomous Robots, Robotics and Autonomous Systems, Swarm and Evolutionary Computation, IROS (upcoming)*
 
